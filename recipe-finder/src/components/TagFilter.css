@@ -1,0 +1,30 @@
+.tag-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.filter-tag {
+  font-size: 13px;
+  padding: 5px 14px;
+  border-radius: 999px;
+  border: 1.5px solid #e4e4e4;
+  background: transparent;
+  color: #666;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.15s ease;
+}
+
+.filter-tag:hover {
+  border-color: #c5bff7;
+  color: #5046c8;
+  background: #f5f3ff;
+}
+
+.filter-tag.active {
+  background: #eeecfe;
+  border-color: #c5bff7;
+  color: #4a40b8;
+  font-weight: 500;
+}

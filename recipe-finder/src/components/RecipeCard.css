@@ -1,0 +1,78 @@
+.recipe-card {
+  background: #fff;
+  border: 1px solid #ebebeb;
+  border-radius: 14px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.recipe-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  border-color: #d0d0d0;
+}
+
+.recipe-thumb {
+  width: 100%;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+}
+
+.thumb-veg   { background: #f0f7e8; }
+.thumb-meat  { background: #fdf0ea; }
+.thumb-fish  { background: #e8f3fb; }
+
+.recipe-body {
+  padding: 12px 14px 14px;
+}
+
+.recipe-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 6px;
+  line-height: 1.3;
+}
+
+.recipe-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.time {
+  font-size: 12px;
+  color: #888;
+}
+
+.badge {
+  font-size: 11px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-weight: 500;
+}
+
+.badge-veg  { background: #e4f3d0; color: #3a6e12; }
+.badge-meat { background: #fde8dc; color: #8b3415; }
+.badge-fish { background: #daeef9; color: #0d4f7c; }
+
+.recipe-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.tag-chip {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #f4f4f4;
+  color: #666;
+  border: 1px solid #e8e8e8;
+}
